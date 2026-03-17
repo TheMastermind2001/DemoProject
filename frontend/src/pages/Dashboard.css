@@ -1,0 +1,72 @@
+.dashboard h1 {
+  margin: 0 0 1.5rem 0;
+  font-size: 1.5rem;
+  color: #eee;
+}
+
+.btn-upload {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  background: #64ffda;
+  color: #1a1a2e;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  transition: opacity 0.2s;
+}
+
+.btn-upload:hover {
+  opacity: 0.9;
+}
+
+.loading,
+.error,
+.empty,
+.hint {
+  color: #8892b0;
+  margin: 1rem 0;
+}
+
+.error {
+  color: #e57373;
+}
+
+.hint {
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.video-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.video-list li {
+  margin-bottom: 0.5rem;
+}
+
+.video-list a {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background: #16213e;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #eee;
+  transition: background 0.2s;
+}
+
+.video-list a:hover {
+  background: #1f2d4a;
+}
+
+.video-title {
+  font-weight: 500;
+}
+
+.video-meta {
+  font-size: 0.8rem;
+  color: #8892b0;
+}

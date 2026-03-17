@@ -1,0 +1,49 @@
+.home-page {
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.home-page h1 {
+  font-size: 2rem;
+  color: #eee;
+  margin: 0 0 1rem 0;
+}
+
+.tagline {
+  color: #8892b0;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.home-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.home-actions .btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.btn-primary {
+  background: #64ffda;
+  color: #1a1a2e;
+}
+
+.btn-secondary {
+  background: #16213e;
+  color: #64ffda;
+  border: 1px solid #64ffda;
+}
+
+.home-actions .btn:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,9 @@
+/* App-level overrides - most styling is in layout + page CSS */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
